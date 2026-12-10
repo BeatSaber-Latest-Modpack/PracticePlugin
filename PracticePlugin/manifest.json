@@ -5,7 +5,7 @@
   "gameVersion": "1.47.0",
   "id": "PracticePlugin",
   "name": "PracticePlugin",
-  "version": "9.1.1",
+  "version": "9.1.1+modpack.1",
   "dependsOn": {
     "BSIPA": "^4.3.7",
     "SiraUtil": "^3.3.1",
